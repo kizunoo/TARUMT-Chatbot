@@ -1,4 +1,4 @@
-# TAR UMT Student Assistant Chatbot
+# TAR UMT Student Assistant Chatbot (Unofficial)
 
 An agentic, privacy-aware, multi-tiered Retrieval-Augmented Generation (RAG) university assistant built for **Tunku Abdul Rahman University of Management and Technology (TAR UMT)**.
 
