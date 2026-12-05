@@ -1,0 +1,3504 @@
+[
+    {
+        "student_id": "23WMR00001",
+        "student_name": "Anitha Subramaniam",
+        "phone_number": "010-2215889",
+        "home_address": "69, Taman Melati, Kuala Lumpur",
+        "birthday": "2004-10-02",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2512.89,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 4994.1,
+                "status": "Paid",
+                "date": "2025-01-07"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5030.91,
+                "status": "Paid",
+                "date": "2025-06-10"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2478.74,
+                "status": "Paid",
+                "date": "2025-10-11"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 4993.51,
+                "status": "Paid",
+                "date": "2026-01-14"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5002.59,
+                "status": "Paid",
+                "date": "2026-06-05"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2560.1,
+                "status": "Paid",
+                "date": "2026-10-11"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5019.24,
+                "status": "Paid",
+                "date": "2027-01-09"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5038.06,
+                "status": "Paid",
+                "date": "2027-06-18"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2548.97,
+                "status": "Outstanding",
+                "date": "2027-10-12"
+            }
+        ],
+        "current_subjects": [
+            "Cloud Computing",
+            "Artificial Intelligence Foundations",
+            "Software Engineering Project",
+            "Cybersecurity Essentials"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Cloud Computing",
+                "grade": "A"
+            },
+            {
+                "subject": "Artificial Intelligence Foundations",
+                "grade": "A+"
+            },
+            {
+                "subject": "Software Engineering Project",
+                "grade": "B"
+            },
+            {
+                "subject": "Cybersecurity Essentials",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00002",
+        "student_name": "Zi Yang Goh",
+        "phone_number": "019-2645037",
+        "home_address": "23, Wangsa Maju, Kuala Lumpur",
+        "birthday": "2005-04-24",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 5200.63,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5206.57,
+                "status": "Paid",
+                "date": "2025-01-07"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5212.74,
+                "status": "Paid",
+                "date": "2025-06-05"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2621.86,
+                "status": "Paid",
+                "date": "2025-10-14"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5233.08,
+                "status": "Paid",
+                "date": "2026-01-13"
+            }
+        ],
+        "current_subjects": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Web Development",
+            "Operating Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "grade": "B"
+            },
+            {
+                "subject": "Object-Oriented Programming",
+                "grade": "A"
+            },
+            {
+                "subject": "Web Development",
+                "grade": "B"
+            },
+            {
+                "subject": "Operating Systems",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00003",
+        "student_name": "Ridhwan binti Yusof",
+        "phone_number": "011-9739070",
+        "home_address": "2, Sri Rampai, Kuala Lumpur",
+        "birthday": "2002-08-16",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2969.92,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5899.29,
+                "status": "Paid",
+                "date": "2025-01-09"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5986.69,
+                "status": "Paid",
+                "date": "2025-06-06"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2980.68,
+                "status": "Paid",
+                "date": "2025-10-05"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5910.32,
+                "status": "Paid",
+                "date": "2026-01-19"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5894.64,
+                "status": "Paid",
+                "date": "2026-06-12"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2929.21,
+                "status": "Paid",
+                "date": "2026-10-08"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5930.62,
+                "status": "Paid",
+                "date": "2027-01-06"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5949.66,
+                "status": "Paid",
+                "date": "2027-06-10"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2997.15,
+                "status": "Paid",
+                "date": "2027-10-12"
+            }
+        ],
+        "current_subjects": [
+            "Automation System Design",
+            "Machine Vision",
+            "Engineering Project Management",
+            "Mechatronics Capstone"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Automation System Design",
+                "grade": "B+"
+            },
+            {
+                "subject": "Machine Vision",
+                "grade": "A+"
+            },
+            {
+                "subject": "Engineering Project Management",
+                "grade": "A+"
+            },
+            {
+                "subject": "Mechatronics Capstone",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00004",
+        "student_name": "Kok Weng Tan",
+        "phone_number": "012-5391088",
+        "home_address": "98, Jalan Genting Kelang, Kuala Lumpur",
+        "birthday": "2002-10-23",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5479.34,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5484.37,
+                "status": "Paid",
+                "date": "2025-01-15"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5479.52,
+                "status": "Paid",
+                "date": "2025-06-20"
+            }
+        ],
+        "current_subjects": [
+            "Introduction to Programming",
+            "Database Management",
+            "Discrete Mathematics",
+            "Systems Analysis"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Introduction to Programming",
+                "grade": "A+"
+            },
+            {
+                "subject": "Database Management",
+                "grade": "B"
+            },
+            {
+                "subject": "Discrete Mathematics",
+                "grade": "A+"
+            },
+            {
+                "subject": "Systems Analysis",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00005",
+        "student_name": "Amirul binti Ali",
+        "phone_number": "017-9891438",
+        "home_address": "87, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2002-04-02",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 3,
+        "semester_fees": 2698.87,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5403.71,
+                "status": "Paid",
+                "date": "2025-01-14"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5382.24,
+                "status": "Paid",
+                "date": "2025-06-18"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2745.03,
+                "status": "Paid",
+                "date": "2025-10-12"
+            }
+        ],
+        "current_subjects": [
+            "Principles of Accounting",
+            "Business Mathematics",
+            "Microeconomics",
+            "Business Communication"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Principles of Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Mathematics",
+                "grade": "A"
+            },
+            {
+                "subject": "Microeconomics",
+                "grade": "A+"
+            },
+            {
+                "subject": "Business Communication",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00006",
+        "student_name": "Vikram Nair",
+        "phone_number": "014-8996243",
+        "home_address": "97, Jalan Genting Kelang, Kuala Lumpur",
+        "birthday": "2003-09-09",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2564.91,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5094.25,
+                "status": "Paid",
+                "date": "2025-01-13"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5121.92,
+                "status": "Paid",
+                "date": "2025-06-09"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2601.31,
+                "status": "Paid",
+                "date": "2025-10-08"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5111.63,
+                "status": "Paid",
+                "date": "2026-01-20"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5147.57,
+                "status": "Paid",
+                "date": "2026-06-08"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2587.18,
+                "status": "Outstanding",
+                "date": "2026-10-11"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "A"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "C"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "B+"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00007",
+        "student_name": "Lavanya Raju",
+        "phone_number": "011-9753907",
+        "home_address": "38, Setapak Jaya, Kuala Lumpur",
+        "birthday": "2002-01-21",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2612.08,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5253.93,
+                "status": "Paid",
+                "date": "2025-01-07"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5209.16,
+                "status": "Paid",
+                "date": "2025-06-18"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2593.68,
+                "status": "Paid",
+                "date": "2025-10-18"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5181.89,
+                "status": "Paid",
+                "date": "2026-01-09"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5250.81,
+                "status": "Paid",
+                "date": "2026-06-09"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2581.94,
+                "status": "Paid",
+                "date": "2026-10-15"
+            }
+        ],
+        "current_subjects": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Web Development",
+            "Operating Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "grade": "B+"
+            },
+            {
+                "subject": "Object-Oriented Programming",
+                "grade": "C"
+            },
+            {
+                "subject": "Web Development",
+                "grade": "B+"
+            },
+            {
+                "subject": "Operating Systems",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00008",
+        "student_name": "Yong Kang Ng",
+        "phone_number": "018-6404153",
+        "home_address": "42, Jalan Kepong, Kuala Lumpur",
+        "birthday": "2005-09-11",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2578.38,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5145.56,
+                "status": "Paid",
+                "date": "2025-01-19"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5195.43,
+                "status": "Paid",
+                "date": "2025-06-17"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2575.74,
+                "status": "Paid",
+                "date": "2025-10-15"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5164.77,
+                "status": "Paid",
+                "date": "2026-01-18"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5193.1,
+                "status": "Paid",
+                "date": "2026-06-18"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2529.57,
+                "status": "Paid",
+                "date": "2026-10-09"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "A+"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "C"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "C"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00009",
+        "student_name": "Shi Min Lee",
+        "phone_number": "010-7878896",
+        "home_address": "3, Jalan Gombak, Kuala Lumpur",
+        "birthday": "2003-09-16",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 1,
+        "semester_fees": 5763.2,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5780.3,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5769.0,
+                "status": "Paid",
+                "date": "2025-06-07"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2929.94,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5782.01,
+                "status": "Paid",
+                "date": "2026-01-12"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5802.77,
+                "status": "Paid",
+                "date": "2026-06-05"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2898.53,
+                "status": "Paid",
+                "date": "2026-10-05"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5788.95,
+                "status": "Paid",
+                "date": "2027-01-08"
+            }
+        ],
+        "current_subjects": [
+            "Automation System Design",
+            "Machine Vision",
+            "Engineering Project Management",
+            "Mechatronics Capstone"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Automation System Design",
+                "grade": "A+"
+            },
+            {
+                "subject": "Machine Vision",
+                "grade": "B+"
+            },
+            {
+                "subject": "Engineering Project Management",
+                "grade": "A+"
+            },
+            {
+                "subject": "Mechatronics Capstone",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00010",
+        "student_name": "Shu Wen Chan",
+        "phone_number": "018-9191391",
+        "home_address": "80, Jalan Ampang, Kuala Lumpur",
+        "birthday": "2001-05-09",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5070.91,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5086.53,
+                "status": "Paid",
+                "date": "2025-01-14"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5104.65,
+                "status": "Outstanding",
+                "date": "2025-06-09"
+            }
+        ],
+        "current_subjects": [
+            "Introduction to Programming",
+            "Database Management",
+            "Discrete Mathematics",
+            "Systems Analysis"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Introduction to Programming",
+                "grade": "A"
+            },
+            {
+                "subject": "Database Management",
+                "grade": "B+"
+            },
+            {
+                "subject": "Discrete Mathematics",
+                "grade": "C"
+            },
+            {
+                "subject": "Systems Analysis",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00011",
+        "student_name": "Jun Hao Lee",
+        "phone_number": "015-4918427",
+        "home_address": "25, Jalan Ipoh, Kuala Lumpur",
+        "birthday": "2002-09-08",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5972.81,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5950.75,
+                "status": "Paid",
+                "date": "2025-01-05"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5997.9,
+                "status": "Paid",
+                "date": "2025-06-11"
+            }
+        ],
+        "current_subjects": [
+            "Engineering Mathematics 1",
+            "Circuit Analysis",
+            "Programming for Engineers",
+            "Digital Electronics"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Engineering Mathematics 1",
+                "grade": "B"
+            },
+            {
+                "subject": "Circuit Analysis",
+                "grade": "B+"
+            },
+            {
+                "subject": "Programming for Engineers",
+                "grade": "B"
+            },
+            {
+                "subject": "Digital Electronics",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00012",
+        "student_name": "Hui Ling Cheah",
+        "phone_number": "018-9926564",
+        "home_address": "82, Taman Melati, Kuala Lumpur",
+        "birthday": "2002-12-05",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5377.63,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5355.43,
+                "status": "Paid",
+                "date": "2025-01-11"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5340.4,
+                "status": "Paid",
+                "date": "2025-06-09"
+            }
+        ],
+        "current_subjects": [
+            "Introduction to Programming",
+            "Database Management",
+            "Discrete Mathematics",
+            "Systems Analysis"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Introduction to Programming",
+                "grade": "B"
+            },
+            {
+                "subject": "Database Management",
+                "grade": "A"
+            },
+            {
+                "subject": "Discrete Mathematics",
+                "grade": "B+"
+            },
+            {
+                "subject": "Systems Analysis",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00013",
+        "student_name": "Arjun Pillai",
+        "phone_number": "010-8193589",
+        "home_address": "98, Sri Rampai, Kuala Lumpur",
+        "birthday": "2004-12-02",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2512.47,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5017.03,
+                "status": "Paid",
+                "date": "2025-01-12"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5069.3,
+                "status": "Paid",
+                "date": "2025-06-17"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2517.17,
+                "status": "Paid",
+                "date": "2025-10-19"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5023.1,
+                "status": "Paid",
+                "date": "2026-01-09"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5065.38,
+                "status": "Paid",
+                "date": "2026-06-12"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2525.83,
+                "status": "Paid",
+                "date": "2026-10-05"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5032.5,
+                "status": "Paid",
+                "date": "2027-01-14"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5050.57,
+                "status": "Paid",
+                "date": "2027-06-16"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2559.89,
+                "status": "Paid",
+                "date": "2027-10-15"
+            }
+        ],
+        "current_subjects": [
+            "Advanced Financial Reporting",
+            "Auditing",
+            "Corporate Finance",
+            "Strategic Management"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Advanced Financial Reporting",
+                "grade": "A+"
+            },
+            {
+                "subject": "Auditing",
+                "grade": "C"
+            },
+            {
+                "subject": "Corporate Finance",
+                "grade": "B+"
+            },
+            {
+                "subject": "Strategic Management",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00014",
+        "student_name": "Rajan Pillai",
+        "phone_number": "018-4698126",
+        "home_address": "48, Jalan Ampang, Kuala Lumpur",
+        "birthday": "2002-08-04",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 2,
+        "semester_fees": 5995.84,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6042.15,
+                "status": "Paid",
+                "date": "2025-01-15"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6002.95,
+                "status": "Paid",
+                "date": "2025-06-19"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3027.99,
+                "status": "Paid",
+                "date": "2025-10-18"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5968.47,
+                "status": "Paid",
+                "date": "2026-01-16"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5984.12,
+                "status": "Outstanding",
+                "date": "2026-06-12"
+            }
+        ],
+        "current_subjects": [
+            "Microcontrollers & Embedded Systems",
+            "Robotics Kinematics",
+            "Signals and Systems",
+            "Control Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Microcontrollers & Embedded Systems",
+                "grade": "B+"
+            },
+            {
+                "subject": "Robotics Kinematics",
+                "grade": "B"
+            },
+            {
+                "subject": "Signals and Systems",
+                "grade": "C"
+            },
+            {
+                "subject": "Control Systems",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00015",
+        "student_name": "Azfar bin Abdullah",
+        "phone_number": "011-6729780",
+        "home_address": "17, Wangsa Maju, Kuala Lumpur",
+        "birthday": "2002-07-14",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2524.02,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5024.93,
+                "status": "Paid",
+                "date": "2025-01-14"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5022.34,
+                "status": "Paid",
+                "date": "2025-06-19"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2548.88,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5025.39,
+                "status": "Paid",
+                "date": "2026-01-18"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5027.05,
+                "status": "Paid",
+                "date": "2026-06-08"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2573.44,
+                "status": "Paid",
+                "date": "2026-10-14"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5001.61,
+                "status": "Paid",
+                "date": "2027-01-20"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5081.24,
+                "status": "Paid",
+                "date": "2027-06-15"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2564.52,
+                "status": "Outstanding",
+                "date": "2027-10-12"
+            }
+        ],
+        "current_subjects": [
+            "Advanced Financial Reporting",
+            "Auditing",
+            "Corporate Finance",
+            "Strategic Management"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Advanced Financial Reporting",
+                "grade": "C"
+            },
+            {
+                "subject": "Auditing",
+                "grade": "B+"
+            },
+            {
+                "subject": "Corporate Finance",
+                "grade": "B"
+            },
+            {
+                "subject": "Strategic Management",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00016",
+        "student_name": "Cheng Han Ng",
+        "phone_number": "012-2782025",
+        "home_address": "89, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2004-04-13",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 6121.16,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6108.18,
+                "status": "Paid",
+                "date": "2025-01-10"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6125.15,
+                "status": "Paid",
+                "date": "2025-06-07"
+            }
+        ],
+        "current_subjects": [
+            "Culinary Essentials",
+            "Food Safety & Sanitation",
+            "Introduction to Hospitality",
+            "Basic Baking"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Culinary Essentials",
+                "grade": "B+"
+            },
+            {
+                "subject": "Food Safety & Sanitation",
+                "grade": "B"
+            },
+            {
+                "subject": "Introduction to Hospitality",
+                "grade": "A+"
+            },
+            {
+                "subject": "Basic Baking",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00017",
+        "student_name": "Pei Xuan Lim",
+        "phone_number": "019-7216693",
+        "home_address": "23, Wangsa Maju, Kuala Lumpur",
+        "birthday": "2004-10-01",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 1,
+        "semester_fees": 6032.3,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6070.55,
+                "status": "Outstanding",
+                "date": "2025-01-09"
+            }
+        ],
+        "current_subjects": [
+            "Engineering Mathematics 1",
+            "Circuit Analysis",
+            "Programming for Engineers",
+            "Digital Electronics"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Engineering Mathematics 1",
+                "grade": "A+"
+            },
+            {
+                "subject": "Circuit Analysis",
+                "grade": "B"
+            },
+            {
+                "subject": "Programming for Engineers",
+                "grade": "A+"
+            },
+            {
+                "subject": "Digital Electronics",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00018",
+        "student_name": "Lavanya Pillai",
+        "phone_number": "011-1822968",
+        "home_address": "13, Wangsa Maju, Kuala Lumpur",
+        "birthday": "2001-08-17",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 2,
+        "semester_fees": 5630.13,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5617.25,
+                "status": "Paid",
+                "date": "2025-01-19"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5620.89,
+                "status": "Paid",
+                "date": "2025-06-05"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2784.16,
+                "status": "Paid",
+                "date": "2025-10-09"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5662.72,
+                "status": "Paid",
+                "date": "2026-01-07"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5659.65,
+                "status": "Paid",
+                "date": "2026-06-16"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2790.65,
+                "status": "Paid",
+                "date": "2026-10-17"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5659.74,
+                "status": "Paid",
+                "date": "2027-01-13"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5592.52,
+                "status": "Outstanding",
+                "date": "2027-06-13"
+            }
+        ],
+        "current_subjects": [
+            "Automation System Design",
+            "Machine Vision",
+            "Engineering Project Management",
+            "Mechatronics Capstone"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Automation System Design",
+                "grade": "B"
+            },
+            {
+                "subject": "Machine Vision",
+                "grade": "A"
+            },
+            {
+                "subject": "Engineering Project Management",
+                "grade": "A+"
+            },
+            {
+                "subject": "Mechatronics Capstone",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00019",
+        "student_name": "Farhan binti Ahmad",
+        "phone_number": "011-2415270",
+        "home_address": "28, Jalan Genting Kelang, Kuala Lumpur",
+        "birthday": "2004-04-27",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5985.15,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5975.15,
+                "status": "Paid",
+                "date": "2025-01-11"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5963.02,
+                "status": "Paid",
+                "date": "2025-06-08"
+            }
+        ],
+        "current_subjects": [
+            "Engineering Mathematics 1",
+            "Circuit Analysis",
+            "Programming for Engineers",
+            "Digital Electronics"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Engineering Mathematics 1",
+                "grade": "A"
+            },
+            {
+                "subject": "Circuit Analysis",
+                "grade": "A"
+            },
+            {
+                "subject": "Programming for Engineers",
+                "grade": "B+"
+            },
+            {
+                "subject": "Digital Electronics",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00020",
+        "student_name": "Nabilah binti Yusof",
+        "phone_number": "014-1083641",
+        "home_address": "85, Sri Rampai, Kuala Lumpur",
+        "birthday": "2002-06-27",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 3229.9,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6419.14,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6493.42,
+                "status": "Paid",
+                "date": "2025-06-15"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3241.25,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6501.09,
+                "status": "Paid",
+                "date": "2026-01-05"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6475.2,
+                "status": "Paid",
+                "date": "2026-06-06"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3223.17,
+                "status": "Outstanding",
+                "date": "2026-10-17"
+            }
+        ],
+        "current_subjects": [
+            "Gastronomy",
+            "Kitchen Management",
+            "Menu Design & Cost Control",
+            "Quantity Food Production"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Gastronomy",
+                "grade": "A+"
+            },
+            {
+                "subject": "Kitchen Management",
+                "grade": "A"
+            },
+            {
+                "subject": "Menu Design & Cost Control",
+                "grade": "C"
+            },
+            {
+                "subject": "Quantity Food Production",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00021",
+        "student_name": "Vikram Pillai",
+        "phone_number": "018-5424373",
+        "home_address": "66, Sri Rampai, Kuala Lumpur",
+        "birthday": "2003-08-15",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 6168.6,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6172.74,
+                "status": "Paid",
+                "date": "2025-01-06"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6137.64,
+                "status": "Outstanding",
+                "date": "2025-06-06"
+            }
+        ],
+        "current_subjects": [
+            "Culinary Essentials",
+            "Food Safety & Sanitation",
+            "Introduction to Hospitality",
+            "Basic Baking"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Culinary Essentials",
+                "grade": "C"
+            },
+            {
+                "subject": "Food Safety & Sanitation",
+                "grade": "B"
+            },
+            {
+                "subject": "Introduction to Hospitality",
+                "grade": "C"
+            },
+            {
+                "subject": "Basic Baking",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00022",
+        "student_name": "Farah binti Ali",
+        "phone_number": "016-1122766",
+        "home_address": "23, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2003-04-11",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2965.16,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5938.68,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5883.72,
+                "status": "Paid",
+                "date": "2025-06-12"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2928.71,
+                "status": "Paid",
+                "date": "2025-10-15"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5908.8,
+                "status": "Paid",
+                "date": "2026-01-05"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5952.81,
+                "status": "Paid",
+                "date": "2026-06-12"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3003.35,
+                "status": "Outstanding",
+                "date": "2026-10-13"
+            }
+        ],
+        "current_subjects": [
+            "Gastronomy",
+            "Kitchen Management",
+            "Menu Design & Cost Control",
+            "Quantity Food Production"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Gastronomy",
+                "grade": "C"
+            },
+            {
+                "subject": "Kitchen Management",
+                "grade": "C"
+            },
+            {
+                "subject": "Menu Design & Cost Control",
+                "grade": "A+"
+            },
+            {
+                "subject": "Quantity Food Production",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00023",
+        "student_name": "Aina binti Razak",
+        "phone_number": "018-9537028",
+        "home_address": "11, Taman Melati, Kuala Lumpur",
+        "birthday": "2005-07-05",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 1,
+        "semester_fees": 5208.86,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5223.73,
+                "status": "Paid",
+                "date": "2025-01-07"
+            }
+        ],
+        "current_subjects": [
+            "Introduction to Programming",
+            "Database Management",
+            "Discrete Mathematics",
+            "Systems Analysis"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Introduction to Programming",
+                "grade": "B"
+            },
+            {
+                "subject": "Database Management",
+                "grade": "A"
+            },
+            {
+                "subject": "Discrete Mathematics",
+                "grade": "B"
+            },
+            {
+                "subject": "Systems Analysis",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00024",
+        "student_name": "Syafiqah bin Hassan",
+        "phone_number": "017-8230290",
+        "home_address": "49, Jalan Kepong, Kuala Lumpur",
+        "birthday": "2002-11-21",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5984.6,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6022.06,
+                "status": "Paid",
+                "date": "2025-01-07"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5979.9,
+                "status": "Outstanding",
+                "date": "2025-06-05"
+            }
+        ],
+        "current_subjects": [
+            "Engineering Mathematics 1",
+            "Circuit Analysis",
+            "Programming for Engineers",
+            "Digital Electronics"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Engineering Mathematics 1",
+                "grade": "A+"
+            },
+            {
+                "subject": "Circuit Analysis",
+                "grade": "A"
+            },
+            {
+                "subject": "Programming for Engineers",
+                "grade": "A"
+            },
+            {
+                "subject": "Digital Electronics",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00025",
+        "student_name": "Dinesh Raju",
+        "phone_number": "014-6864549",
+        "home_address": "50, Jalan Ipoh, Kuala Lumpur",
+        "birthday": "2005-11-03",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 2,
+        "semester_fees": 6100.68,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6096.07,
+                "status": "Paid",
+                "date": "2025-01-09"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6126.63,
+                "status": "Paid",
+                "date": "2025-06-16"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3029.41,
+                "status": "Paid",
+                "date": "2025-10-12"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6053.55,
+                "status": "Paid",
+                "date": "2026-01-14"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6121.65,
+                "status": "Paid",
+                "date": "2026-06-19"
+            }
+        ],
+        "current_subjects": [
+            "Microcontrollers & Embedded Systems",
+            "Robotics Kinematics",
+            "Signals and Systems",
+            "Control Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Microcontrollers & Embedded Systems",
+                "grade": "B+"
+            },
+            {
+                "subject": "Robotics Kinematics",
+                "grade": "A"
+            },
+            {
+                "subject": "Signals and Systems",
+                "grade": "B+"
+            },
+            {
+                "subject": "Control Systems",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00026",
+        "student_name": "Izzat bin Hassan",
+        "phone_number": "011-3667581",
+        "home_address": "69, Jalan Ampang, Kuala Lumpur",
+        "birthday": "2002-11-06",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 5601.1,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5565.18,
+                "status": "Paid",
+                "date": "2025-01-09"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5650.26,
+                "status": "Paid",
+                "date": "2025-06-07"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2808.28,
+                "status": "Paid",
+                "date": "2025-10-07"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5570.05,
+                "status": "Outstanding",
+                "date": "2026-01-17"
+            }
+        ],
+        "current_subjects": [
+            "Microcontrollers & Embedded Systems",
+            "Robotics Kinematics",
+            "Signals and Systems",
+            "Control Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Microcontrollers & Embedded Systems",
+                "grade": "B"
+            },
+            {
+                "subject": "Robotics Kinematics",
+                "grade": "C"
+            },
+            {
+                "subject": "Signals and Systems",
+                "grade": "C"
+            },
+            {
+                "subject": "Control Systems",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00027",
+        "student_name": "Suresh Subramaniam",
+        "phone_number": "018-5910365",
+        "home_address": "5, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2002-03-02",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 2,
+        "semester_fees": 6035.18,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6052.3,
+                "status": "Paid",
+                "date": "2025-01-12"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6057.07,
+                "status": "Paid",
+                "date": "2025-06-12"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3041.96,
+                "status": "Paid",
+                "date": "2025-10-06"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6016.24,
+                "status": "Paid",
+                "date": "2026-01-13"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6031.52,
+                "status": "Paid",
+                "date": "2026-06-20"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2975.33,
+                "status": "Paid",
+                "date": "2026-10-16"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 6003.5,
+                "status": "Paid",
+                "date": "2027-01-06"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 6032.59,
+                "status": "Paid",
+                "date": "2027-06-19"
+            }
+        ],
+        "current_subjects": [
+            "Advanced Culinary Artistry",
+            "Food & Beverage Law",
+            "Catering Operations",
+            "Gastropreneurship"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Advanced Culinary Artistry",
+                "grade": "C"
+            },
+            {
+                "subject": "Food & Beverage Law",
+                "grade": "A+"
+            },
+            {
+                "subject": "Catering Operations",
+                "grade": "C"
+            },
+            {
+                "subject": "Gastropreneurship",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00028",
+        "student_name": "Hui Ling Chan",
+        "phone_number": "019-8133379",
+        "home_address": "59, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2002-09-17",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 2,
+        "semester_fees": 6196.76,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6183.56,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6176.0,
+                "status": "Paid",
+                "date": "2025-06-05"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3068.91,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6202.92,
+                "status": "Paid",
+                "date": "2026-01-18"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6167.72,
+                "status": "Paid",
+                "date": "2026-06-12"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3078.09,
+                "status": "Paid",
+                "date": "2026-10-19"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 6208.61,
+                "status": "Paid",
+                "date": "2027-01-15"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 6193.59,
+                "status": "Paid",
+                "date": "2027-06-15"
+            }
+        ],
+        "current_subjects": [
+            "Advanced Culinary Artistry",
+            "Food & Beverage Law",
+            "Catering Operations",
+            "Gastropreneurship"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Advanced Culinary Artistry",
+                "grade": "A"
+            },
+            {
+                "subject": "Food & Beverage Law",
+                "grade": "A"
+            },
+            {
+                "subject": "Catering Operations",
+                "grade": "B"
+            },
+            {
+                "subject": "Gastropreneurship",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00029",
+        "student_name": "Nabilah bin Rahman",
+        "phone_number": "018-8876692",
+        "home_address": "97, Taman Melati, Kuala Lumpur",
+        "birthday": "2004-06-22",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 3083.34,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6150.28,
+                "status": "Paid",
+                "date": "2025-01-11"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6143.05,
+                "status": "Paid",
+                "date": "2025-06-07"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3091.46,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6200.86,
+                "status": "Paid",
+                "date": "2026-01-17"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6140.72,
+                "status": "Paid",
+                "date": "2026-06-17"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3116.7,
+                "status": "Paid",
+                "date": "2026-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Gastronomy",
+            "Kitchen Management",
+            "Menu Design & Cost Control",
+            "Quantity Food Production"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Gastronomy",
+                "grade": "A+"
+            },
+            {
+                "subject": "Kitchen Management",
+                "grade": "C"
+            },
+            {
+                "subject": "Menu Design & Cost Control",
+                "grade": "A"
+            },
+            {
+                "subject": "Quantity Food Production",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00030",
+        "student_name": "Xin Yi Lim",
+        "phone_number": "013-1410582",
+        "home_address": "46, Jalan Ipoh, Kuala Lumpur",
+        "birthday": "2001-12-01",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 5947.35,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5913.36,
+                "status": "Paid",
+                "date": "2025-01-09"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5972.33,
+                "status": "Paid",
+                "date": "2025-06-12"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2955.28,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5975.73,
+                "status": "Paid",
+                "date": "2026-01-13"
+            }
+        ],
+        "current_subjects": [
+            "Gastronomy",
+            "Kitchen Management",
+            "Menu Design & Cost Control",
+            "Quantity Food Production"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Gastronomy",
+                "grade": "B+"
+            },
+            {
+                "subject": "Kitchen Management",
+                "grade": "C"
+            },
+            {
+                "subject": "Menu Design & Cost Control",
+                "grade": "A"
+            },
+            {
+                "subject": "Quantity Food Production",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00031",
+        "student_name": "Cheng Han Tan",
+        "phone_number": "016-4748269",
+        "home_address": "84, Jalan Ampang, Kuala Lumpur",
+        "birthday": "2005-11-25",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 3,
+        "semester_fees": 2470.74,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 4921.78,
+                "status": "Paid",
+                "date": "2025-01-12"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 4897.98,
+                "status": "Paid",
+                "date": "2025-06-18"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2453.1,
+                "status": "Paid",
+                "date": "2025-10-20"
+            }
+        ],
+        "current_subjects": [
+            "Principles of Accounting",
+            "Business Mathematics",
+            "Microeconomics",
+            "Business Communication"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Principles of Accounting",
+                "grade": "A"
+            },
+            {
+                "subject": "Business Mathematics",
+                "grade": "B+"
+            },
+            {
+                "subject": "Microeconomics",
+                "grade": "A+"
+            },
+            {
+                "subject": "Business Communication",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00032",
+        "student_name": "Zhi Wei Yap",
+        "phone_number": "018-7008957",
+        "home_address": "46, Sri Rampai, Kuala Lumpur",
+        "birthday": "2003-06-20",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 5187.94,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5190.75,
+                "status": "Paid",
+                "date": "2025-01-15"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5234.0,
+                "status": "Paid",
+                "date": "2025-06-17"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2577.77,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5230.19,
+                "status": "Paid",
+                "date": "2026-01-16"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "B"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "A+"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00033",
+        "student_name": "Farhan binti Yusof",
+        "phone_number": "013-5522007",
+        "home_address": "24, Jalan Gombak, Kuala Lumpur",
+        "birthday": "2003-05-03",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 1,
+        "semester_fees": 5157.27,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5153.19,
+                "status": "Paid",
+                "date": "2025-01-18"
+            }
+        ],
+        "current_subjects": [
+            "Introduction to Programming",
+            "Database Management",
+            "Discrete Mathematics",
+            "Systems Analysis"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Introduction to Programming",
+                "grade": "A"
+            },
+            {
+                "subject": "Database Management",
+                "grade": "A"
+            },
+            {
+                "subject": "Discrete Mathematics",
+                "grade": "A"
+            },
+            {
+                "subject": "Systems Analysis",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00034",
+        "student_name": "Nur Hidayah bin Ismail",
+        "phone_number": "015-8980682",
+        "home_address": "47, Setapak Jaya, Kuala Lumpur",
+        "birthday": "2004-05-09",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 1,
+        "semester_fees": 5005.41,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5032.97,
+                "status": "Outstanding",
+                "date": "2025-01-14"
+            }
+        ],
+        "current_subjects": [
+            "Principles of Accounting",
+            "Business Mathematics",
+            "Microeconomics",
+            "Business Communication"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Principles of Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Mathematics",
+                "grade": "B+"
+            },
+            {
+                "subject": "Microeconomics",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Communication",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00035",
+        "student_name": "Shu Wen Goh",
+        "phone_number": "011-6838817",
+        "home_address": "30, Setapak Jaya, Kuala Lumpur",
+        "birthday": "2004-03-08",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 2,
+        "semester_fees": 5068.45,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5049.32,
+                "status": "Paid",
+                "date": "2025-01-05"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5099.85,
+                "status": "Paid",
+                "date": "2025-06-16"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2526.91,
+                "status": "Paid",
+                "date": "2025-10-10"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5117.12,
+                "status": "Paid",
+                "date": "2026-01-18"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5053.47,
+                "status": "Paid",
+                "date": "2026-06-05"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "C"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "A+"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00036",
+        "student_name": "Izzat binti Ali",
+        "phone_number": "010-7363452",
+        "home_address": "88, Setapak Jaya, Kuala Lumpur",
+        "birthday": "2002-03-09",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 4807.97,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 4774.48,
+                "status": "Paid",
+                "date": "2025-01-20"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 4840.07,
+                "status": "Paid",
+                "date": "2025-06-05"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2362.67,
+                "status": "Paid",
+                "date": "2025-10-16"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 4788.66,
+                "status": "Paid",
+                "date": "2026-01-15"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "A+"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "B"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "B+"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00037",
+        "student_name": "Amirul bin Hassan",
+        "phone_number": "017-6839715",
+        "home_address": "32, Taman Melati, Kuala Lumpur",
+        "birthday": "2004-09-09",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 4951.55,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 4979.74,
+                "status": "Paid",
+                "date": "2025-01-17"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 4910.25,
+                "status": "Paid",
+                "date": "2025-06-06"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2443.67,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 4903.68,
+                "status": "Outstanding",
+                "date": "2026-01-18"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "B"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "C"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00038",
+        "student_name": "Nabilah bin Hassan",
+        "phone_number": "013-8895456",
+        "home_address": "15, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2002-02-02",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 3,
+        "semester_fees": 3076.07,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6189.7,
+                "status": "Paid",
+                "date": "2025-01-19"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6122.72,
+                "status": "Paid",
+                "date": "2025-06-11"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3069.41,
+                "status": "Paid",
+                "date": "2025-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Culinary Essentials",
+            "Food Safety & Sanitation",
+            "Introduction to Hospitality",
+            "Basic Baking"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Culinary Essentials",
+                "grade": "A+"
+            },
+            {
+                "subject": "Food Safety & Sanitation",
+                "grade": "A"
+            },
+            {
+                "subject": "Introduction to Hospitality",
+                "grade": "C"
+            },
+            {
+                "subject": "Basic Baking",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00039",
+        "student_name": "Boon Kiat Ong",
+        "phone_number": "013-3709581",
+        "home_address": "88, Jalan Gombak, Kuala Lumpur",
+        "birthday": "2005-03-11",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Social Science and Humanities",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 3211.64,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6397.63,
+                "status": "Paid",
+                "date": "2025-01-17"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6422.73,
+                "status": "Paid",
+                "date": "2025-06-17"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3168.81,
+                "status": "Paid",
+                "date": "2025-10-16"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6419.55,
+                "status": "Paid",
+                "date": "2026-01-05"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6384.43,
+                "status": "Paid",
+                "date": "2026-06-18"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3181.98,
+                "status": "Paid",
+                "date": "2026-10-09"
+            }
+        ],
+        "current_subjects": [
+            "Gastronomy",
+            "Kitchen Management",
+            "Menu Design & Cost Control",
+            "Quantity Food Production"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Gastronomy",
+                "grade": "B+"
+            },
+            {
+                "subject": "Kitchen Management",
+                "grade": "B"
+            },
+            {
+                "subject": "Menu Design & Cost Control",
+                "grade": "B+"
+            },
+            {
+                "subject": "Quantity Food Production",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00040",
+        "student_name": "Kai Xiang Goh",
+        "phone_number": "015-4982633",
+        "home_address": "21, Sri Rampai, Kuala Lumpur",
+        "birthday": "2002-10-20",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2956.05,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5938.21,
+                "status": "Paid",
+                "date": "2025-01-08"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5889.81,
+                "status": "Paid",
+                "date": "2025-06-05"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2955.32,
+                "status": "Paid",
+                "date": "2025-10-06"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5939.09,
+                "status": "Paid",
+                "date": "2026-01-17"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5943.83,
+                "status": "Paid",
+                "date": "2026-06-14"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2995.76,
+                "status": "Paid",
+                "date": "2026-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Microcontrollers & Embedded Systems",
+            "Robotics Kinematics",
+            "Signals and Systems",
+            "Control Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Microcontrollers & Embedded Systems",
+                "grade": "A"
+            },
+            {
+                "subject": "Robotics Kinematics",
+                "grade": "A"
+            },
+            {
+                "subject": "Signals and Systems",
+                "grade": "C"
+            },
+            {
+                "subject": "Control Systems",
+                "grade": "B"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00041",
+        "student_name": "Hanis binti Yusof",
+        "phone_number": "017-5324376",
+        "home_address": "8, Jalan Kepong, Kuala Lumpur",
+        "birthday": "2001-01-09",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2628.29,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5207.84,
+                "status": "Paid",
+                "date": "2025-01-13"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5262.98,
+                "status": "Paid",
+                "date": "2025-06-08"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2674.92,
+                "status": "Paid",
+                "date": "2025-10-09"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5216.81,
+                "status": "Paid",
+                "date": "2026-01-16"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5292.41,
+                "status": "Paid",
+                "date": "2026-06-05"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2616.29,
+                "status": "Paid",
+                "date": "2026-10-11"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5276.7,
+                "status": "Paid",
+                "date": "2027-01-18"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5290.12,
+                "status": "Paid",
+                "date": "2027-06-17"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2657.53,
+                "status": "Paid",
+                "date": "2027-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Cloud Computing",
+            "Artificial Intelligence Foundations",
+            "Software Engineering Project",
+            "Cybersecurity Essentials"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Cloud Computing",
+                "grade": "B+"
+            },
+            {
+                "subject": "Artificial Intelligence Foundations",
+                "grade": "B+"
+            },
+            {
+                "subject": "Software Engineering Project",
+                "grade": "A"
+            },
+            {
+                "subject": "Cybersecurity Essentials",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00042",
+        "student_name": "Yong Kang Lee",
+        "phone_number": "016-5315683",
+        "home_address": "92, Sri Rampai, Kuala Lumpur",
+        "birthday": "2005-01-20",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 1,
+        "current_semester": 2,
+        "semester_fees": 5681.16,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5677.01,
+                "status": "Paid",
+                "date": "2025-01-08"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5717.73,
+                "status": "Paid",
+                "date": "2025-06-05"
+            }
+        ],
+        "current_subjects": [
+            "Engineering Mathematics 1",
+            "Circuit Analysis",
+            "Programming for Engineers",
+            "Digital Electronics"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Engineering Mathematics 1",
+                "grade": "C"
+            },
+            {
+                "subject": "Circuit Analysis",
+                "grade": "C"
+            },
+            {
+                "subject": "Programming for Engineers",
+                "grade": "A+"
+            },
+            {
+                "subject": "Digital Electronics",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00043",
+        "student_name": "Li Ying Yap",
+        "phone_number": "012-2639435",
+        "home_address": "42, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2001-12-08",
+        "is_student": true,
+        "interested_campus": "Perak",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 2534.93,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5100.34,
+                "status": "Paid",
+                "date": "2025-01-11"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5027.9,
+                "status": "Paid",
+                "date": "2025-06-20"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2566.88,
+                "status": "Paid",
+                "date": "2025-10-10"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5081.98,
+                "status": "Paid",
+                "date": "2026-01-20"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5037.34,
+                "status": "Paid",
+                "date": "2026-06-19"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2550.98,
+                "status": "Paid",
+                "date": "2026-10-07"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 5105.25,
+                "status": "Paid",
+                "date": "2027-01-06"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 5021.8,
+                "status": "Paid",
+                "date": "2027-06-12"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 2549.48,
+                "status": "Paid",
+                "date": "2027-10-10"
+            }
+        ],
+        "current_subjects": [
+            "Advanced Financial Reporting",
+            "Auditing",
+            "Corporate Finance",
+            "Strategic Management"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Advanced Financial Reporting",
+                "grade": "B"
+            },
+            {
+                "subject": "Auditing",
+                "grade": "A"
+            },
+            {
+                "subject": "Corporate Finance",
+                "grade": "C"
+            },
+            {
+                "subject": "Strategic Management",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00044",
+        "student_name": "Mei Ling Ong",
+        "phone_number": "016-7803316",
+        "home_address": "44, Wangsa Maju, Kuala Lumpur",
+        "birthday": "2001-09-01",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 4875.19,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 4920.58,
+                "status": "Paid",
+                "date": "2025-01-05"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 4835.18,
+                "status": "Paid",
+                "date": "2025-06-06"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2413.2,
+                "status": "Paid",
+                "date": "2025-10-15"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 4916.04,
+                "status": "Paid",
+                "date": "2026-01-20"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "A+"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "C"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "A+"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00045",
+        "student_name": "Hanis bin Hassan",
+        "phone_number": "017-9237359",
+        "home_address": "36, Jalan Genting Kelang, Kuala Lumpur",
+        "birthday": "2005-12-16",
+        "is_student": true,
+        "interested_campus": "Sabah",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 2,
+        "semester_fees": 5470.25,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5437.33,
+                "status": "Paid",
+                "date": "2025-01-09"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5511.72,
+                "status": "Paid",
+                "date": "2025-06-15"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2697.14,
+                "status": "Paid",
+                "date": "2025-10-09"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5502.36,
+                "status": "Paid",
+                "date": "2026-01-14"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5422.49,
+                "status": "Paid",
+                "date": "2026-06-06"
+            }
+        ],
+        "current_subjects": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Web Development",
+            "Operating Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "grade": "B"
+            },
+            {
+                "subject": "Object-Oriented Programming",
+                "grade": "C"
+            },
+            {
+                "subject": "Web Development",
+                "grade": "A"
+            },
+            {
+                "subject": "Operating Systems",
+                "grade": "C"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00046",
+        "student_name": "Farhana binti Razak",
+        "phone_number": "010-9405384",
+        "home_address": "45, Setapak Jaya, Kuala Lumpur",
+        "birthday": "2005-04-20",
+        "is_student": true,
+        "interested_campus": "Kuala Lumpur",
+        "faculty_interest": "Faculty of Engineering and Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 3,
+        "current_semester": 3,
+        "semester_fees": 3088.49,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 6205.88,
+                "status": "Paid",
+                "date": "2025-01-10"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 6132.39,
+                "status": "Paid",
+                "date": "2025-06-07"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 3080.03,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 6173.25,
+                "status": "Paid",
+                "date": "2026-01-13"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 6216.95,
+                "status": "Paid",
+                "date": "2026-06-07"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 3064.76,
+                "status": "Paid",
+                "date": "2026-10-18"
+            },
+            {
+                "semester": "Y3S1",
+                "amount": 6221.05,
+                "status": "Paid",
+                "date": "2027-01-18"
+            },
+            {
+                "semester": "Y3S2",
+                "amount": 6208.79,
+                "status": "Paid",
+                "date": "2027-06-14"
+            },
+            {
+                "semester": "Y3S3(Short)",
+                "amount": 3128.86,
+                "status": "Paid",
+                "date": "2027-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Automation System Design",
+            "Machine Vision",
+            "Engineering Project Management",
+            "Mechatronics Capstone"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Automation System Design",
+                "grade": "C"
+            },
+            {
+                "subject": "Machine Vision",
+                "grade": "C"
+            },
+            {
+                "subject": "Engineering Project Management",
+                "grade": "B"
+            },
+            {
+                "subject": "Mechatronics Capstone",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00047",
+        "student_name": "Jing Yi Lee",
+        "phone_number": "010-3751259",
+        "home_address": "49, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2002-05-25",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 2,
+        "semester_fees": 5290.94,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5307.15,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5279.42,
+                "status": "Paid",
+                "date": "2025-06-18"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2657.0,
+                "status": "Paid",
+                "date": "2025-10-18"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5331.49,
+                "status": "Paid",
+                "date": "2026-01-11"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5310.85,
+                "status": "Paid",
+                "date": "2026-06-15"
+            }
+        ],
+        "current_subjects": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Web Development",
+            "Operating Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "grade": "C"
+            },
+            {
+                "subject": "Object-Oriented Programming",
+                "grade": "A"
+            },
+            {
+                "subject": "Web Development",
+                "grade": "C"
+            },
+            {
+                "subject": "Operating Systems",
+                "grade": "A+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00048",
+        "student_name": "Mei Ling Lee",
+        "phone_number": "012-2820233",
+        "home_address": "4, Jalan Gombak, Kuala Lumpur",
+        "birthday": "2001-07-06",
+        "is_student": true,
+        "interested_campus": "Johor",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 1,
+        "semester_fees": 5353.85,
+        "fees_outstanding": false,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5379.64,
+                "status": "Paid",
+                "date": "2025-01-20"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5361.75,
+                "status": "Paid",
+                "date": "2025-06-10"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2692.23,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5399.46,
+                "status": "Paid",
+                "date": "2026-01-14"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "B"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "C"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "C"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "B+"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00049",
+        "student_name": "Farhana bin Ismail",
+        "phone_number": "014-1215504",
+        "home_address": "49, Jalan Pahang, Kuala Lumpur",
+        "birthday": "2005-11-03",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Computing and Information Technology",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2556.5,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5134.31,
+                "status": "Paid",
+                "date": "2025-01-18"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5080.79,
+                "status": "Paid",
+                "date": "2025-06-15"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2529.94,
+                "status": "Paid",
+                "date": "2025-10-17"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5133.55,
+                "status": "Paid",
+                "date": "2026-01-05"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5160.31,
+                "status": "Paid",
+                "date": "2026-06-17"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2553.63,
+                "status": "Outstanding",
+                "date": "2026-10-14"
+            }
+        ],
+        "current_subjects": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Web Development",
+            "Operating Systems"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Data Structures & Algorithms",
+                "grade": "A+"
+            },
+            {
+                "subject": "Object-Oriented Programming",
+                "grade": "A+"
+            },
+            {
+                "subject": "Web Development",
+                "grade": "A"
+            },
+            {
+                "subject": "Operating Systems",
+                "grade": "A"
+            }
+        ]
+    },
+    {
+        "student_id": "23WMR00050",
+        "student_name": "Li Ying Ong",
+        "phone_number": "017-3933887",
+        "home_address": "40, Jalan Kepong, Kuala Lumpur",
+        "birthday": "2004-02-12",
+        "is_student": true,
+        "interested_campus": "Pahang",
+        "faculty_interest": "Faculty of Accountancy, Finance and Business",
+        "academic_level": "Bachelor's Degree",
+        "academic_year": 2,
+        "current_semester": 3,
+        "semester_fees": 2605.98,
+        "fees_outstanding": true,
+        "fees_history": [
+            {
+                "semester": "Y1S1",
+                "amount": 5245.59,
+                "status": "Paid",
+                "date": "2025-01-10"
+            },
+            {
+                "semester": "Y1S2",
+                "amount": 5213.72,
+                "status": "Paid",
+                "date": "2025-06-10"
+            },
+            {
+                "semester": "Y1S3(Short)",
+                "amount": 2612.76,
+                "status": "Paid",
+                "date": "2025-10-20"
+            },
+            {
+                "semester": "Y2S1",
+                "amount": 5215.22,
+                "status": "Paid",
+                "date": "2026-01-17"
+            },
+            {
+                "semester": "Y2S2",
+                "amount": 5248.1,
+                "status": "Paid",
+                "date": "2026-06-19"
+            },
+            {
+                "semester": "Y2S3(Short)",
+                "amount": 2636.97,
+                "status": "Outstanding",
+                "date": "2026-10-07"
+            }
+        ],
+        "current_subjects": [
+            "Financial Accounting",
+            "Management Accounting",
+            "Business Law",
+            "Marketing Principles"
+        ],
+        "completed_courses": [
+            {
+                "subject": "Financial Accounting",
+                "grade": "A"
+            },
+            {
+                "subject": "Management Accounting",
+                "grade": "B+"
+            },
+            {
+                "subject": "Business Law",
+                "grade": "C"
+            },
+            {
+                "subject": "Marketing Principles",
+                "grade": "B"
+            }
+        ]
+    }
+]

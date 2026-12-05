@@ -1,0 +1,112 @@
+// ============================================================
+// TARUMT Bot — Database Entity-Relationship Diagram (DBML)
+// Generated from: core/database/models.py (3NF SQLAlchemy)
+// ============================================================
+
+Table users {
+  student_id        varchar(20)  [primary key, not null, note: "TAR UMT matrix number e.g. 23WMR09943"]
+  student_name      varchar(128) [not null, default: ""]
+  password_hash     varchar(256) [not null]
+  is_admin          boolean      [not null, default: false]
+  created_at        datetime     [not null]
+  birthday          varchar(32)
+  interested_campus varchar(64)
+  is_student        boolean      [not null, default: true]
+  faculty_interest  varchar(64)
+  academic_level    varchar(64)
+  phone_number      varchar(20)  [not null, default: "000-0000000"]
+  home_address      text
+  academic_year     integer      [not null, default: 1]
+  current_semester  integer      [not null, default: 1]
+  semester_fees     float        [not null, default: 0.0]
+  fees_outstanding  boolean      [not null, default: false]
+  fees_history      text         [note: "JSON string"]
+  current_subjects  text         [note: "JSON string"]
+}
+
+Table programs {
+  program_code         varchar(32)  [primary key, not null, note: "e.g. BSWE, BSCS-KL"]
+  program_name         varchar(256) [not null]
+  tuition_fee          float        [not null, default: 0.0]
+  department           varchar(128) [not null, default: ""]
+  minimum_requirements text         [note: "JSON - e.g. {Mathematics: B, Physics: C}"]
+}
+
+Table scholarships {
+  scholarship_id  integer      [primary key, increment]
+  name            varchar(128) [not null]
+  criteria        text         [note: "JSON - e.g. {min_As: 9}"]
+  coverage_amount float        [not null, default: 0.0]
+}
+
+Table enrollments {
+  enrollment_id integer     [primary key, increment]
+  student_id    varchar(20) [not null]
+  program_code  varchar(32) [not null]
+  cgpa          float       [note: "Overall CGPA for this programme"]
+  status        varchar(32) [not null, default: "Active", note: "Active | Graduated | Dropped"]
+  intake_batch  varchar(32) [note: "e.g. May 2026"]
+}
+
+Table chat_history {
+  id          integer     [primary key, increment]
+  student_id  varchar(20) [not null]
+  sender_role varchar(16) [not null, note: "user | assistant"]
+  message     text        [not null]
+  timestamp   datetime    [not null]
+}
+
+Table chat_sessions {
+  id         integer      [primary key, increment]
+  student_id varchar(20)  [not null]
+  title      varchar(120) [not null, default: "New Chat"]
+  created_at datetime     [not null]
+}
+
+Table chat_messages {
+  id         integer     [primary key, increment]
+  session_id integer     [not null]
+  role       varchar(16) [not null, note: "user | assistant"]
+  content    text        [not null]
+  sources    text        [default: "[]", note: "JSON-encoded list[str]"]
+  created_at datetime    [not null]
+}
+
+Table campus_events {
+  event_id           integer      [primary key, increment]
+  source             varchar(128) [not null, note: "e.g. instagram_tarumt.official"]
+  post_text          text
+  date_posted        datetime
+  extracted_keywords text         [note: "comma-separated"]
+  post_url           varchar(512) [unique]
+  raw_json           text         [note: "full API payload"]
+  synced_at          datetime     [not null]
+}
+
+Table event_rsvps {
+  id         integer     [primary key, increment]
+  student_id varchar(20) [not null]
+  event_id   integer     [not null]
+  status     varchar(32) [not null, default: "attending"]
+}
+
+Table student_scholarships {
+  id                 integer     [primary key, increment]
+  student_id         varchar(20) [not null]
+  scholarship_id     integer     [not null]
+  application_status varchar(32) [not null, default: "pending"]
+}
+
+// ============================================================
+// Relationship Definitions
+// ============================================================
+
+Ref: users.student_id < enrollments.student_id
+Ref: programs.program_code < enrollments.program_code
+Ref: users.student_id < chat_history.student_id
+Ref: users.student_id < chat_sessions.student_id
+Ref: chat_sessions.id < chat_messages.session_id
+Ref: users.student_id < event_rsvps.student_id
+Ref: campus_events.event_id < event_rsvps.event_id
+Ref: users.student_id < student_scholarships.student_id
+Ref: scholarships.scholarship_id < student_scholarships.scholarship_id
