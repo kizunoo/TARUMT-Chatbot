@@ -69,7 +69,7 @@ tarumt_bot/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/tarumt_bot.git
+git clone https://github.com/kizunoo/TARUMT-Chatbot.git
 cd tarumt_bot
 ```
 
